@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>University Registration form</h1>
+    <h6>Please fill out the form below to register</h6>
+     <hr>
+    <form >
+                <h3>Personal details</h3>
+                <label for="name">First name:</label>
+                <input type="text" name="name" id="name" placeholder="e.g.:Simran" required>
+                <br>
+                <label for="name1">Last name:</label>
+                <input type="text" name="name1" id="name1" placeholder="e.g.:kumari">
+                <br>
+                <label for="bday">Date of Birthday:</label>
+                <input type="date" name="bday" id="bday">
+                <br>
+                <label for="gender">Gender:</label>
+                <br>
+                <label for="male">Male</label>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="female">FeMale</label>
+                <input type="radio" id="female" name="gender" value="male">
+                <label for="other">Other</label>
+                <input type="radio" id="other" name="gender" value="other">
+                <br>
+                <label for="pic">Upload your photo:</label>
+                <br>
+                <input type="file" name="file" id="pic">
+                <hr>
+                <h3>Contact Information</h3>
+                <br>
+                <label for="email">Email Address:</label>
+                <input type="email" name="email" id="email">
+                <br>
+                <label for="number">Phone Number:</label>
+                <input type="tel" name="number" id="number">
+                <br>
+                <label for="address">Mailing Address:</label>
+                 <textarea name="address" id="address"></textarea>
+                 <hr>
+                 <h3>Academic Information</h3>
+                 <label for="course">Select your course:</label>
+                 <select name="course" id="course">
+                    <option value="choose your course">-choose your course-</option>
+                    <option value="CSE">CSE</option>
+                    <option value="Civil">Civil</option>
+                    <option value="Electrical">Electrical</option>
+                    <option value="Mechanical">Mechanical</option>
+                 </select>
+                 <br>
+                 <label >Extracurricular Activities:</label>
+                 <br>
+                 <label for="sports">Sports</label>
+                 <input type="checkbox" name="interest" id="sports" value="sports">
+                 <label for="music">Music & Arts</label>
+                 <input type="checkbox" name="interest" id="music" value="music">
+                 <label for="tech">Technology Clubs</label>
+                 <input type="checkbox" name="interest" id="tech" value="tech">
+                 <label for="volunteer">Volunteering</label>
+                 <input type="checkbox" name="interest" id="volunteer" value="volunteer">
+                 <hr>
+                 <h3>Create Your Account</h3>
+                 <label for="pass">Create Your Password:</label>
+                 <input type="password" name="password" id="pass">
+                 <br>
+                 <label for="ques">Security Question:</label>
+                 <select name="ques" id="ques">
+                    <option value="ques">What was your first pet's name?</option>
+                    <option value="ques">what is your favourite subject?</option>
+                    <option value="ques">what is your interest?</option>
+                 </select>
+                 <br>
+                 <label for="answer">Security Answer:</label>
+                 <textarea name="answer" id="answer"></textarea>
+                 <br>
+                 <button type="submit">Register</button>
+                 <button type="reset">Clear Form</button>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    background-color:rgb(162, 188, 212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.box{
+    width: 400px;
+    /* height: 400px; */
+    background-color: rgb(201, 155, 163);
+    padding: 60px;
+    border-radius: 10px;
+    border-color: black;
+}
+
+h1{
+    /* background-color: rgb(155, 136, 173); */
+    text-align: center;
+    margin-bottom: 20px;
+    color: blue;
+    border-color: black;
+    border-radius: 2px;
+}
+
+label{
+    font-size: 25px;
+    font-weight: 300;
+    margin-bottom: 5px;
+}
+input{
+    width: 300px;
+    height: 20px;
+    padding: 15px;
+    font-size: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+button{
+     cursor: pointer;   /*this will convert cursor into pointer when it will go to login button */
+}

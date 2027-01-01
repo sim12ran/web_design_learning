@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: grey;
+}
+
+.container{
+    display: grid;
+    grid-template-rows: /*100px 100px*/ 1fr 1fr;    /*no of rows bta rha h*/
+    grid-template-columns: /*100px 100px*/ 1fr 1fr;  /* no of columns bta rha h*/
+    background-color: blueviolet;
+    padding: 10px;
+    gap: 5px;     /*this gap will arise overflow of child on container, thats why we will use fr for row and column*/
+    height: 200px;
+    width: 200px;
+    
+}
+
+.first{
+    background-color: coral;
+    font-size: 25px;
+    text-align: center;
+}
+.second{
+    background-color: bisque;
+     font-size: 25px;
+     text-align: center;
+}
+.third{
+    background-color: blue;
+     font-size: 25px;
+     text-align: center;
+}
+.fourth{
+    background-color: burlywood;
+     font-size: 25px;
+     text-align: center;
+}
